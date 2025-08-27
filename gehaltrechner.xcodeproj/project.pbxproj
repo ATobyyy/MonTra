@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		EED4F4142E5F4DE400564AE5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EED4F3FE2E5F4DE200564AE5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EED4F4052E5F4DE200564AE5;
+			remoteInfo = gehaltrechner;
+		};
+		EED4F41E2E5F4DE400564AE5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EED4F3FE2E5F4DE200564AE5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EED4F4052E5F4DE200564AE5;
+			remoteInfo = gehaltrechner;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		EED4F4062E5F4DE200564AE5 /* gehaltrechner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = gehaltrechner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EED4F4132E5F4DE400564AE5 /* gehaltrechnerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = gehaltrechnerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EED4F41D2E5F4DE400564AE5 /* gehaltrechnerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = gehaltrechnerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EED4F4082E5F4DE200564AE5 /* gehaltrechner */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = gehaltrechner;
+			sourceTree = "<group>";
+		};
+		EED4F4162E5F4DE400564AE5 /* gehaltrechnerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = gehaltrechnerTests;
+			sourceTree = "<group>";
+		};
+		EED4F4202E5F4DE400564AE5 /* gehaltrechnerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = gehaltrechnerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EED4F4032E5F4DE200564AE5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EED4F4102E5F4DE400564AE5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EED4F41A2E5F4DE400564AE5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EED4F3FD2E5F4DE200564AE5 = {
+			isa = PBXGroup;
+			children = (
+				EED4F4082E5F4DE200564AE5 /* gehaltrechner */,
+				EED4F4162E5F4DE400564AE5 /* gehaltrechnerTests */,
+				EED4F4202E5F4DE400564AE5 /* gehaltrechnerUITests */,
+				EED4F4072E5F4DE200564AE5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EED4F4072E5F4DE200564AE5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EED4F4062E5F4DE200564AE5 /* gehaltrechner.app */,
+				EED4F4132E5F4DE400564AE5 /* gehaltrechnerTests.xctest */,
+				EED4F41D2E5F4DE400564AE5 /* gehaltrechnerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EED4F4052E5F4DE200564AE5 /* gehaltrechner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EED4F4272E5F4DE400564AE5 /* Build configuration list for PBXNativeTarget "gehaltrechner" */;
+			buildPhases = (
+				EED4F4022E5F4DE200564AE5 /* Sources */,
+				EED4F4032E5F4DE200564AE5 /* Frameworks */,
+				EED4F4042E5F4DE200564AE5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EED4F4082E5F4DE200564AE5 /* gehaltrechner */,
+			);
+			name = gehaltrechner;
+			packageProductDependencies = (
+			);
+			productName = gehaltrechner;
+			productReference = EED4F4062E5F4DE200564AE5 /* gehaltrechner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EED4F4122E5F4DE400564AE5 /* gehaltrechnerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EED4F42A2E5F4DE400564AE5 /* Build configuration list for PBXNativeTarget "gehaltrechnerTests" */;
+			buildPhases = (
+				EED4F40F2E5F4DE400564AE5 /* Sources */,
+				EED4F4102E5F4DE400564AE5 /* Frameworks */,
+				EED4F4112E5F4DE400564AE5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EED4F4152E5F4DE400564AE5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EED4F4162E5F4DE400564AE5 /* gehaltrechnerTests */,
+			);
+			name = gehaltrechnerTests;
+			packageProductDependencies = (
+			);
+			productName = gehaltrechnerTests;
+			productReference = EED4F4132E5F4DE400564AE5 /* gehaltrechnerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EED4F41C2E5F4DE400564AE5 /* gehaltrechnerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EED4F42D2E5F4DE400564AE5 /* Build configuration list for PBXNativeTarget "gehaltrechnerUITests" */;
+			buildPhases = (
+				EED4F4192E5F4DE400564AE5 /* Sources */,
+				EED4F41A2E5F4DE400564AE5 /* Frameworks */,
+				EED4F41B2E5F4DE400564AE5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EED4F41F2E5F4DE400564AE5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EED4F4202E5F4DE400564AE5 /* gehaltrechnerUITests */,
+			);
+			name = gehaltrechnerUITests;
+			packageProductDependencies = (
+			);
+			productName = gehaltrechnerUITests;
+			productReference = EED4F41D2E5F4DE400564AE5 /* gehaltrechnerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EED4F3FE2E5F4DE200564AE5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					EED4F4052E5F4DE200564AE5 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					EED4F4122E5F4DE400564AE5 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EED4F4052E5F4DE200564AE5;
+					};
+					EED4F41C2E5F4DE400564AE5 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EED4F4052E5F4DE200564AE5;
+					};
+				};
+			};
+			buildConfigurationList = EED4F4012E5F4DE200564AE5 /* Build configuration list for PBXProject "gehaltrechner" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EED4F3FD2E5F4DE200564AE5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EED4F4072E5F4DE200564AE5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EED4F4052E5F4DE200564AE5 /* gehaltrechner */,
+				EED4F4122E5F4DE400564AE5 /* gehaltrechnerTests */,
+				EED4F41C2E5F4DE400564AE5 /* gehaltrechnerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EED4F4042E5F4DE200564AE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EED4F4112E5F4DE400564AE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EED4F41B2E5F4DE400564AE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EED4F4022E5F4DE200564AE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EED4F40F2E5F4DE400564AE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EED4F4192E5F4DE400564AE5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EED4F4152E5F4DE400564AE5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EED4F4052E5F4DE200564AE5 /* gehaltrechner */;
+			targetProxy = EED4F4142E5F4DE400564AE5 /* PBXContainerItemProxy */;
+		};
+		EED4F41F2E5F4DE400564AE5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EED4F4052E5F4DE200564AE5 /* gehaltrechner */;
+			targetProxy = EED4F41E2E5F4DE400564AE5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EED4F4252E5F4DE400564AE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EED4F4262E5F4DE400564AE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EED4F4282E5F4DE400564AE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Tobias-Aufschlaeger.gehaltrechner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EED4F4292E5F4DE400564AE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Tobias-Aufschlaeger.gehaltrechner";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EED4F42B2E5F4DE400564AE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Tobias-Aufschlaeger.gehaltrechnerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/gehaltrechner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/gehaltrechner";
+			};
+			name = Debug;
+		};
+		EED4F42C2E5F4DE400564AE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Tobias-Aufschlaeger.gehaltrechnerTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/gehaltrechner.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/gehaltrechner";
+			};
+			name = Release;
+		};
+		EED4F42E2E5F4DE400564AE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Tobias-Aufschlaeger.gehaltrechnerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = gehaltrechner;
+			};
+			name = Debug;
+		};
+		EED4F42F2E5F4DE400564AE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = DJ8L892N52;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Tobias-Aufschlaeger.gehaltrechnerUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = gehaltrechner;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EED4F4012E5F4DE200564AE5 /* Build configuration list for PBXProject "gehaltrechner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EED4F4252E5F4DE400564AE5 /* Debug */,
+				EED4F4262E5F4DE400564AE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EED4F4272E5F4DE400564AE5 /* Build configuration list for PBXNativeTarget "gehaltrechner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EED4F4282E5F4DE400564AE5 /* Debug */,
+				EED4F4292E5F4DE400564AE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EED4F42A2E5F4DE400564AE5 /* Build configuration list for PBXNativeTarget "gehaltrechnerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EED4F42B2E5F4DE400564AE5 /* Debug */,
+				EED4F42C2E5F4DE400564AE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EED4F42D2E5F4DE400564AE5 /* Build configuration list for PBXNativeTarget "gehaltrechnerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EED4F42E2E5F4DE400564AE5 /* Debug */,
+				EED4F42F2E5F4DE400564AE5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EED4F3FE2E5F4DE200564AE5 /* Project object */;
+}
